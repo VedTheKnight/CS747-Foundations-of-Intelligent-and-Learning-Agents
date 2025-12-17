@@ -1,0 +1,7 @@
+1. Referred to KL-UCB implementation from the autograder for Tasks 1 and 3 for the parameters to ensure consistency, wrote the code myself however
+2. Task 2 : 
+    - https://en.wikipedia.org/wiki/Conjugate_prior
+    - https://en.wikipedia.org/wiki/Poisson_distribution
+    - https://en.wikipedia.org/wiki/Gamma_distribution
+    - https://homepage.divms.uiowa.edu/~mbognar/applets/gamma.html
+3. Task 3 : No references 
